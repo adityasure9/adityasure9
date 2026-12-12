@@ -1,53 +1,20 @@
-### Hello<!--👋--><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="34px">! This is Aditya Sure.
+## Hi, I'm Aditya 👋
 
-I am an aspiring data scientist who enjoys connecting the dots: be it ideas from different disciplines, people from different teams, or applications from different industries. I have strong technical skills and an academic background in engineering, statistics, and machine learning.
+Software Dev Engineer at **Amazon**, building LLM pipelines, internal tools and model inference benchmarks for Alexa for Shopping. Before that I built full-stack web apps with React, Node.js and MongoDB, including open-source work on the Highest Good Network app for One Community Global.
 
-### Connect with me:
+M.S. in Computer Science, University of Florida.
 
-[<img align="left" alt="codeSTACKr | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="codeSTACKr | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+**Portfolio:** [adityasure.netlify.app](https://adityasure.netlify.app/) · **Email:** adityasure980@gmail.com
 
-<br />
-<br />
+### Projects
 
-### Skills:
-<img align="left" alt="C" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/c/c.png"/>
-<img align="left" alt="C plus plus" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/cpp/cpp.png"/>
-<img align="left" alt="java" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/java/java.png"/>
-<img align="left" alt="python" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"/>
-<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
-<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />
-<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
-<img align="left" alt="SQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" />
+| Project | What it is |
+|---|---|
+| [PortfolioWebsite](https://github.com/adityasure9/PortfolioWebsite) | My portfolio site (React), deployed on Netlify |
+| [HighestGoodNetworkApp](https://github.com/adityasure9/HighestGoodNetworkApp) | Fork of One Community Global's HGNv2 app (React, Node.js, MongoDB) that I contributed to |
+| [Ecommerce](https://github.com/adityasure9/Ecommerce) | MERN shopping site with auth, cart and Stripe checkout |
+| [Spark-AR-Game-Filter](https://github.com/adityasure9/Spark-AR-Game-Filter) | Instagram AR racing game built in Spark AR for the Facebook AR Open Program |
 
+### Tech
 
-<br />
-<br />
-
-### Desktop Tools I use :
-
-<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />
-<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />
-<img align="left" alt="MySQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" />
-<img align="left" alt="Sublime-Text" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sublime-text/sublime-text.png" />
-<img align="left" alt="MySQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/firefox/firefox.png" />
-
-
-<br />
-<br />
-
-[instagram]: https://www.instagram.com/suresameer/
-[linkedin]: https://www.linkedin.com/in/aditya-sure-406093180/
-
-<br />
-<br />
-
-
-<img src="https://github-readme-stats.vercel.app/api?username=adityvardan&show_icons=true&theme=radical"/>
-
-<br />
-<br />
-
-### Find my projects and repositories below
-<img alt="Down" width="34px" src="https://media.giphy.com/media/26vIfVoRG8NrbjfQQ/giphy.gif"/>
+Python · Java · JavaScript · React · Node.js · Express · MongoDB · SQL · AWS · Azure · Docker
